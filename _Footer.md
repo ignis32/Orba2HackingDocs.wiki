@@ -5,9 +5,7 @@ Orba preset locations on the local file system
 [Orba preset locations on the local file system](https://github.com/ignis32/Orba2HackingDocs/wiki/ORBA2-PRESET-LOCATIONS)
 
 
-What format sample files should be in:
-
-[Sample file format](https://github.com/ignis32/Orba2HackingDocs/wiki/Samples-file-format)
+What format sample files should be in:[Sample file format](https://github.com/ignis32/Orba2HackingDocs/wiki/Samples-file-format)
 
 Explanation for some internals of the sample-based Lead/Bass/Chord presets
 [SampledSound](https://github.com/ignis32/Orba2HackingDocs/wiki/SampleSound)
