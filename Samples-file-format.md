@@ -4,7 +4,7 @@ Format for the Orba2  factory samples is  **PCM signed 16-bit little-endian 4800
 Mono and stereo seems to work both.
 
 Using non 48khz samples still work, but playback will still happen in 48khz. As result, sample is played in the different speed and pitch is changed.
-For example, 44khz samples will play 1.08844 faster.
+For example, 44khz samples will play 1.08844 faster and became out of tune.
 This can be compensated by pitch= setting in SampledSound.
 
 Warning:
