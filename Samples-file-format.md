@@ -1,4 +1,4 @@
-Format for the Orba2  factory samples is  ** PCM signed 16-bit little-endian 48000hz.**
+Format for the Orba2  factory samples is  **PCM signed 16-bit little-endian 48000hz**
 
 
 Mono and stereo seems to work both.
