@@ -1,5 +1,6 @@
 
 **GIT BASH / Linux bash**
+
  one liner  to download the original sample pack
 (Not working in MAC)
 
