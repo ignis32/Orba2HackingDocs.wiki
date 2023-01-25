@@ -12,7 +12,7 @@ _At the time I was messing around with entries like:_
 _<SeekerEntry inputLength="Default" inMin="0" inMax="1" outMin="0" outMax="127"_
  _seekerType="Note" eventSource="Modifier 0 0" noteOffset="0"/>_
 
-_and made arandom change to "Modifier 5 5" directly on the device. The result was a boot loop that neither me, Artiphon or @Subskybox could fix._
+_and made arandom change to **"Modifier 5 5"** directly on the device. The result was a boot loop that neither me, Artiphon or @Subskybox could fix._
  
 
   
