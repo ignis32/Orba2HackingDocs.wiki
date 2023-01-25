@@ -12,6 +12,8 @@ What format sample files should be in:[Sample file format](https://github.com/ig
 
 **Artipreset**
 
+How to break Orba2 completely
+[Known case of ruining Orba2 by wrong artipreset](https://github.com/ignis32/Orba2HackingDocs/wiki/IMPORTANT:-Unreversible-damage-to-Orba2)
 Explanation for some internals of the sample-based Lead/Bass/Chord presets
 [SampledSound](https://github.com/ignis32/Orba2HackingDocs/wiki/SampleSound)
 
