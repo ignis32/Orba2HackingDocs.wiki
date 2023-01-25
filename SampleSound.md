@@ -101,4 +101,15 @@ Each range corresponds to the sampleMap groups.
 
 For example, 45 note will use sampleMap group ```[0,1,2]``` and note 53 will use sampleMap group ```[15,16,17]```, and everything above 53 will trigger group ```[18,19,20]```.
 
-Therefore, to conclude, when you play a note with a certain velocity, Orba2 uses noteThresholds to decide which sampleMap group is responsible for this note, and after that uses corresponding velocityThresholds group to decide which particular sample (index) should be playe
+Therefore, to conclude, when you play a note with a certain velocity, Orba2 uses noteThresholds to decide which sampleMap group is responsible for this note, and after that uses corresponding velocityThresholds group to decide which particular sample (index) should be played.
+
+
+P.S.   Subskybox's Pandrum custom preset  is a good example of using  multi-velocity  samples:
+```
+<SampleSet name="PanDrum" noteThresholds="45,46,48,50,52,53"
+               velocityThresholds="[50,90][50,90][50,90][50,90][50,90][50,90][50,90]"
+               sampleMap="[0,1,2][3,4,5][6,7,8][9,10,11][12,13,14][15,16,17][18,19,20]">  
+...
+ 
+```
+
