@@ -5,15 +5,14 @@ quotes:
 
 -----------------
 
-It's possible to break the Orba 2 beyond the help of Artiphon tech support by hacking presets. I finally got round to sending mine back for replacement yesterday and look forward to catching up with some of the latest discoveries.
+_It's possible to break the Orba 2 beyond the help of Artiphon tech support by hacking presets. I finally got round to sending mine back for replacement yesterday and look forward to catching up with some of the latest discoveries._
 
-At the time I was messing around with entries like:
+_At the time I was messing around with entries like:_
 
-<SeekerEntry inputLength="Default" inMin="0" inMax="1" outMin="0" outMax="127"
- seekerType="Note" eventSource="Modifier 0 0" noteOffset="0"/>
+_<SeekerEntry inputLength="Default" inMin="0" inMax="1" outMin="0" outMax="127"_
+ _seekerType="Note" eventSource="Modifier 0 0" noteOffset="0"/>_
 
-
-...and made a random change to "Modifier 5 5" directly on the device. The result was a boot loop that neither me, Artiphon or @Subskybox could fix.
+_and made arandom change to "Modifier 5 5" directly on the device. The result was a boot loop that neither me, Artiphon or @Subskybox could fix._
 -------------------
 
  
