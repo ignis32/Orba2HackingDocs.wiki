@@ -10,6 +10,7 @@ In the  context of emergency content restoration - it still a problem to determi
 
 
 **Mac version**
+
 Mac version of the one-liner to Download all Factory Samples. It should work for a standard Mac setup (although I haven't tested because I have downloaded GNU tools)
 
 
