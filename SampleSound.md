@@ -87,7 +87,7 @@ And, combined with the information from the corresponding sampleMap group, we kn
 
 Also [] means group that contains one single range from 0 to 127, and corresponding sampleMap group will contain only one sample's index, like [0] or [10]
 
-Now for [noteThresholds]
+Now for **[noteThresholds]**
 
 This one defines which sampleMap group will be triggered according to the incoming midi note value.
 
