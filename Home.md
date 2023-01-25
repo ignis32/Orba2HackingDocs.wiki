@@ -32,7 +32,7 @@ Downloading factory content: [Downloading factory content](https://github.com/ig
 
 **Tools**
 
-Subskybox tools: https://github.com/subskybox/Orba/tree/master/orba2
+Subskybox tools: (python tool to generate preset from samples, and deployment script) https://github.com/subskybox/Orba/tree/master/orba2
 
 Ignis32 SF2 to Orba2  converter: https://github.com/ignis32/Sf2toOrba2/tree/main/standalone
 (working, but non-documented ugly mess at the moment)
