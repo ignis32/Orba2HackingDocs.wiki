@@ -104,12 +104,26 @@ For example, 45 note will use sampleMap group ```[0,1,2]``` and note 53 will use
 Therefore, to conclude, when you play a note with a certain velocity, Orba2 uses noteThresholds to decide which sampleMap group is responsible for this note, and after that uses corresponding velocityThresholds group to decide which particular sample (index) should be played.
 
 
-P.S.   Subskybox's Pandrum custom preset  is a good example of using  multi-velocity  samples:
+**Example:**
+
+Subskybox's Pandrum custom preset  is a good example of using  multi-velocity  samples:
+
 ```
 <SampleSet name="PanDrum" noteThresholds="45,46,48,50,52,53"
                velocityThresholds="[50,90][50,90][50,90][50,90][50,90][50,90][50,90]"
                sampleMap="[0,1,2][3,4,5][6,7,8][9,10,11][12,13,14][15,16,17][18,19,20]">  
 ...
- 
 ```
+
+With this confguration, if we:
+ playing note 30 with velocity 45 , will use sample 0  
+ playing note 30 with velocity 55 , will use sample 1
+ playing note 39 with velocity 95 , will use sample 2
+
+playing note 46 with velocity 49 will use sample 3
+...
+playing note 100 with velocity 60 will use sample 19.
+
+and so on.
+
 
